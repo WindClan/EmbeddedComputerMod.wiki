@@ -9,7 +9,7 @@
 - adler32
 - siphash24
 
-`security` has functions are listed below:
+`security` hash functions are listed below:
 - `security.hashStrSHA512(string)`
 - `security.hashStrSHA256(string)`
 - `security.hashStrMurmur3(string)`
